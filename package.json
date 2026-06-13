@@ -1,0 +1,24 @@
+{
+  "name": "challenge-06-benefits-calculator",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5106",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 5106",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "@vitejs/plugin-react": "latest",
+    "typescript": "latest",
+    "vite": "latest",
+    "vitest": "latest"
+  }
+}

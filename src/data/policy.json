@@ -1,0 +1,71 @@
+{
+  "policy_number": "POL-2024-00188",
+  "policyholder": {
+    "name": "Papaya Tech Co., Ltd.",
+    "type": "corporate",
+    "industry": "Technology",
+    "employee_count": 120
+  },
+  "plan": {
+    "name": "Papaya Care Plus",
+    "tier": "Gold",
+    "effective_date": "2024-01-01",
+    "expiry_date": "2024-12-31",
+    "currency": "THB"
+  },
+  "members": {
+    "total": 150,
+    "employee": 120,
+    "dependent_spouse": 20,
+    "dependent_child": 10
+  },
+  "benefits": [
+    {
+      "type": "OUTPATIENT",
+      "annual_limit": 100000,
+      "sub_benefits": [
+        { "name": "Doctor Visit", "limit_per_visit": 2000, "visits_per_year": 30 },
+        { "name": "Diagnostic Tests", "limit_per_year": 15000 },
+        { "name": "Prescription Drugs", "limit_per_visit": 3000 }
+      ]
+    },
+    {
+      "type": "INPATIENT",
+      "annual_limit": 500000,
+      "sub_benefits": [
+        { "name": "Surgery", "limit_per_event": 150000 },
+        { "name": "Hospital Room", "limit_per_day": 4000, "max_days": 30 }
+      ]
+    },
+    {
+      "type": "DENTAL",
+      "annual_limit": 15000,
+      "waiting_period_days": 90,
+      "sub_benefits": [{ "name": "Basic Dental", "limit_per_visit": 5000 }]
+    },
+    {
+      "type": "PHYSIOTHERAPY",
+      "annual_limit": 10000,
+      "sub_benefits": [
+        { "name": "Physical Therapy", "limit_per_visit": 1500, "visits_per_year": 4 }
+      ]
+    },
+    {
+      "type": "MATERNITY",
+      "annual_limit": 50000,
+      "waiting_period_days": 280
+    }
+  ],
+  "exclusions": ["Cosmetic surgery", "LASIK", "Fertility treatment", "Self-inflicted injury"],
+  "copay": {
+    "outpatient": { "percentage": 20 },
+    "dental": { "percentage": 0 },
+    "physiotherapy": { "fixed_amount": 200 }
+  },
+  "deductible": { "annual": 1000, "applies_to": ["INPATIENT"] },
+  "network": {
+    "type": "preferred_provider",
+    "hospital_count": 320,
+    "countries": ["TH"]
+  }
+}

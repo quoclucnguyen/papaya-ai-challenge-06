@@ -1,0 +1,180 @@
+[
+  {
+    "expense_id": "EXP-001",
+    "date": "2024-01-10",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1500,
+    "diagnosis": "Seasonal influenza",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expense_id": "EXP-002",
+    "date": "2024-01-15",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 2500,
+    "diagnosis": "Acute bronchitis",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expense_id": "EXP-003",
+    "date": "2024-02-05",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Diagnostic Tests",
+    "amount": 8000,
+    "diagnosis": "Abdominal pain — ultrasound",
+    "provider": "Bumrungrad International"
+  },
+  {
+    "expense_id": "EXP-004",
+    "date": "2024-02-10",
+    "benefit_type": "DENTAL",
+    "sub_benefit": "Basic Dental",
+    "amount": 3000,
+    "diagnosis": "Tooth extraction",
+    "provider": "Bangkok Smile Dental"
+  },
+  {
+    "expense_id": "EXP-005",
+    "date": "2024-02-20",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Diagnostic Tests",
+    "amount": 12000,
+    "diagnosis": "Chronic headache — MRI scan",
+    "provider": "Bumrungrad International"
+  },
+  {
+    "expense_id": "EXP-006",
+    "date": "2024-03-01",
+    "benefit_type": "OUTPATIENT",
+    "sub_benefit": "Doctor Visit",
+    "amount": 1800,
+    "diagnosis": "Cosmetic surgery consultation",
+    "provider": "Yanhee Hospital"
+  },
+  {
+    "expense_id": "EXP-007",
+    "date": "2024-03-15",
+    "benefit_type": "INPATIENT",
+    "sub_benefit": "Surgery",
+    "amount": 120000,
+    "diagnosis": "Acute appendicitis — appendectomy",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expense_id": "EXP-008",
+    "date": "2024-04-05",
+    "benefit_type": "DENTAL",
+    "sub_benefit": "Basic Dental",
+    "amount": 6000,
+    "diagnosis": "Root canal treatment",
+    "provider": "Bangkok Smile Dental"
+  },
+  {
+    "expense_id": "EXP-009",
+    "date": "2024-05-02",
+    "benefit_type": "DENTAL",
+    "sub_benefit": "Basic Dental",
+    "amount": 4000,
+    "diagnosis": "Composite filling, two molars",
+    "provider": "Bangkok Smile Dental"
+  },
+  {
+    "expense_id": "EXP-010",
+    "date": "2024-05-10",
+    "benefit_type": "INPATIENT",
+    "sub_benefit": "Surgery",
+    "amount": 200000,
+    "diagnosis": "Gallstones — laparoscopic cholecystectomy",
+    "provider": "Samitivej Hospital"
+  },
+  {
+    "expense_id": "EXP-011",
+    "date": "2024-06-01",
+    "benefit_type": "PHYSIOTHERAPY",
+    "sub_benefit": "Physical Therapy",
+    "amount": 1200,
+    "diagnosis": "Lower back pain",
+    "provider": "Bangkok Hospital Rehabilitation Center"
+  },
+  {
+    "expense_id": "EXP-012",
+    "date": "2024-06-08",
+    "benefit_type": "PHYSIOTHERAPY",
+    "sub_benefit": "Physical Therapy",
+    "amount": 1800,
+    "diagnosis": "Lower back pain — follow-up",
+    "provider": "Bangkok Hospital Rehabilitation Center"
+  },
+  {
+    "expense_id": "EXP-013",
+    "date": "2024-06-15",
+    "benefit_type": "PHYSIOTHERAPY",
+    "sub_benefit": "Physical Therapy",
+    "amount": 1500,
+    "diagnosis": "Lower back pain — follow-up",
+    "provider": "Bangkok Hospital Rehabilitation Center"
+  },
+  {
+    "expense_id": "EXP-014",
+    "date": "2024-06-22",
+    "benefit_type": "PHYSIOTHERAPY",
+    "sub_benefit": "Physical Therapy",
+    "amount": 1500,
+    "diagnosis": "Lower back pain — follow-up",
+    "provider": "Bangkok Hospital Rehabilitation Center"
+  },
+  {
+    "expense_id": "EXP-015",
+    "date": "2024-07-06",
+    "benefit_type": "PHYSIOTHERAPY",
+    "sub_benefit": "Physical Therapy",
+    "amount": 1500,
+    "diagnosis": "Lower back pain — follow-up",
+    "provider": "Bangkok Hospital Rehabilitation Center"
+  },
+  {
+    "expense_id": "EXP-016",
+    "date": "2024-08-20",
+    "benefit_type": "INPATIENT",
+    "sub_benefit": "Surgery",
+    "amount": 300000,
+    "diagnosis": "Lumbar disc herniation — discectomy",
+    "provider": "Bumrungrad International"
+  },
+  {
+    "expense_id": "EXP-017",
+    "date": "2024-09-15",
+    "benefit_type": "MATERNITY",
+    "amount": 8000,
+    "diagnosis": "Routine prenatal checkup",
+    "provider": "Samitivej Hospital"
+  },
+  {
+    "expense_id": "EXP-018",
+    "date": "2024-10-05",
+    "benefit_type": "INPATIENT",
+    "sub_benefit": "Surgery",
+    "amount": 120000,
+    "diagnosis": "Femur fracture — internal fixation",
+    "provider": "Bangkok Hospital"
+  },
+  {
+    "expense_id": "EXP-019",
+    "date": "2024-11-12",
+    "benefit_type": "INPATIENT",
+    "sub_benefit": "Surgery",
+    "amount": 50000,
+    "diagnosis": "Inguinal hernia repair",
+    "provider": "Samitivej Hospital"
+  },
+  {
+    "expense_id": "EXP-020",
+    "date": "2024-11-20",
+    "benefit_type": "MATERNITY",
+    "amount": 60000,
+    "diagnosis": "Full-term normal delivery",
+    "provider": "Samitivej Hospital"
+  }
+]
